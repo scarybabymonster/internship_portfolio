@@ -97,7 +97,10 @@ A desktop task manager built for CAT201, developed as a pair project with Aida D
 - Colour coded the task table for completed, overdue and due-today tasks.
 - Saved and loaded tasks as JSON with Gson, stored in the user's home folder so data persists between sessions.
 
-[Add a screenshot of the app here]
+![Smart To-Do List overview](images/01-todo-list-overview.png)
+![Overdue tasks highlighted in red](images/02-overdue-task-highlight.png)
+![Completed tasks in green](images/03-completed-tasks-green.png)
+![Filtering by category](images/04-filter-by-category.png)
 
 ---
 
