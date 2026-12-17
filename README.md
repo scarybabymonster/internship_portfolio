@@ -24,7 +24,8 @@ A web application for buying and selling thrifted products.
 
 **Code:** [ynfarhana/PROJECT_CAT201](https://github.com/ynfarhana/PROJECT_CAT201)
 
-[Add 1 or 2 screenshots of the admin dashboard here]
+![BareThrift admin inventory page](images/barethrift-admin-inventory.png)
+![BareThrift admin customer orders page](images/barethrift-admin-customer-orders.png)
 
 ---
 
@@ -41,7 +42,9 @@ Team project using Oracle Database and Oracle APEX (Jan 2026).
 
 **Code and documents:** [Add a link to the SQL scripts, the ERD image or screenshots in this repo, once uploaded]
 
-[Add the ERD image and a screenshot of the customer dashboard here]
+![Rentify customer dashboard](images/rentify-customer-dashboard.png)
+![Rentify customer registration form](images/rentify-customer-registration.png)
+![Rentify customer document review page](images/rentify-customer-document-review.png)
 
 ---
 
@@ -60,7 +63,9 @@ A job platform designed to be accessible for people with disabilities, with comp
 
 **Code:** [ynfarhana/asibily_app](https://github.com/ynfarhana/asibily_app)
 
-[Add Figma screenshots here]
+![Asibily company dashboard in Figma](images/asibily-company-dashboard.png)
+![Asibily create job post and accessibility needs screens](images/asibily-create-job-and-accessibility.png)
+![Asibily job management and applicants screens](images/asibily-job-management-and-applicants.png)
 
 ---
 
@@ -80,7 +85,8 @@ A digital learning platform prototype for children with special needs, with sepa
 
 **Code:** [nurandiyana/PPDK-Digital-Learning-Platform](https://github.com/nurandiyana/PPDK-Digital-Learning-Platform)
 
-[Add a screenshot of a learning activity here]
+![PPDK learning activities menu](images/ppdk-learning-activities.png)
+![PPDK quiz question with feedback](images/ppdk-quiz-question.png)
 
 ---
 
