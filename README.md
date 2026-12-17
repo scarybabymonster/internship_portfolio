@@ -4,7 +4,7 @@ Software Engineering undergraduate at Universiti Sains Malaysia (CGPA 3.38). Thi
 
 Available for a full-time 24-week internship from 15 February to 1 August 2027.
 
-Contact: imandelaila2005@gmail.com | [LinkedIn]([https://linkedin.com/in/wan-iman-delaila](https://www.linkedin.com/in/wan-iman-delaila-wan-ikhwan-aris-097946345/)
+Contact: imandelaila2005@gmail.com | [LinkedIn]([https://linkedin.com/in/wan-iman-delaila](https://www.linkedin.com/in/wan-iman-delaila-wan-ikhwan-aris-097946345/))
 
 ---
 
